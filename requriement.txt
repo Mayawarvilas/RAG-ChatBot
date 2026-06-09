@@ -1,0 +1,11 @@
+langchain
+langchain-groq
+langchain-openai
+langchain_community
+python-dotenv
+streamlit
+PyPDF2
+sentence-transformers
+chromadb
+uvicorn
+fastapi

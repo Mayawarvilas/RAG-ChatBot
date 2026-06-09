@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>DocQuery</title>
+
+<link rel="stylesheet" href="style.css"/>
+
+<link
+rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.7.0/dist/tabler-icons.min.css"
+/>
+
+</head>
+
+<body>
+
+<div id="shell">
+
+  <!-- LEFT SIDEBAR -->
+  <aside id="sessions-rail">
+
+    <div class="rail-header">
+
+      <span class="brand">
+        DocQuery
+      </span>
+
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN -->
+  <main id="main">
+
+    <!-- TOPBAR -->
+    <header id="topbar">
+
+      <span class="topbar-session-name">
+        RAG ChatBot
+      </span>
+
+    </header>
+
+
+    <!-- CHAT AREA -->
+    <div id="chat-scroll">
+
+      <div id="empty-state">
+
+        <h1>
+          Ask your documents anything
+        </h1>
+
+      </div>
+
+    </div>
+
+
+    <!-- INPUT -->
+    <div id="input-wrap">
+
+      <div id="input-box">
+
+        <textarea
+          id="msg-input"
+          rows="1"
+          placeholder="Ask something..."
+        ></textarea>
+
+        <div class="input-footer">
+
+          <span id="char-count"></span>
+
+          <button id="send-btn">
+
+            <i class="ti ti-arrow-up"></i>
+
+            Send
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <!-- RIGHT PANEL -->
+  <aside id="docs-panel">
+
+    <div class="docs-header">
+
+      <span class="docs-header-title">
+        Knowledge Base
+      </span>
+
+      <button
+        class="icon-btn"
+        onclick="triggerUpload()"
+      >
+        <i class="ti ti-upload"></i>
+      </button>
+
+    </div>
+
+
+    <!-- Uploaded Files -->
+    <div
+      class="docs-content"
+      id="docs-content"
+    >
+
+      <div id="uploaded-files"></div>
+
+    </div>
+
+
+    <!-- Hidden File Input -->
+    <input
+      type="file"
+      id="file-input"
+      multiple
+      accept=".pdf,.txt,.docx,.md"
+      style="display:none"
+    />
+
+  </aside>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
